@@ -1,0 +1,6 @@
+@RecsServer_HostAddress = http://localhost:5079
+
+GET {{RecsServer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

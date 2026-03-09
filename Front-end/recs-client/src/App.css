@@ -1,0 +1,292 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+.header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 50px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: #242424;
+  padding: 2rem;
+  z-index: 1000;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 3.0em;
+}
+
+.main-content {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 150px);
+  gap: 30px;
+}
+
+.main-content button {
+  min-width: 200px;
+  padding: 15px 30px;
+  font-size: 1.2em;
+}
+
+.form-container {
+  max-width: 600px;
+  margin: 0px auto 50px;
+  padding: 30px;
+  background-color: #1a1a1a;
+  border-radius: 10px;
+}
+
+.form-container h2 {
+  margin-bottom: 30px;
+  color: #646cff;
+}
+
+.form-cadastro {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.form-group label {
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: #fff;
+}
+
+.obrigatorio {
+  color: #ff6b6b;
+  margin-left: 5px;
+}
+
+.form-group input,
+.form-group select {
+  padding: 12px;
+  border-radius: 5px;
+  border: 1px solid #444;
+  background-color: #2a2a2a;
+  color: #fff;
+  font-size: 1em;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #646cff;
+}
+
+.form-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.btn-primary {
+  background-color: #646cff;
+  color: white;
+  width: 100%;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1em;
+  font-weight: 500;
+}
+
+.btn-primary:hover {
+  background-color: #535bf2;
+}
+
+.btn-secondary {
+  background-color: #444;
+  color: white;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1em;
+  font-weight: 500;
+}
+
+.btn-secondary:hover {
+  background-color: #666;
+}
+
+.tabela-container {
+  max-width: 1000px;
+  margin: 10px auto 50px;
+  padding: 30px;
+  background-color: #1a1a1a;
+  border-radius: 10px;
+}
+
+.tabela-container h2 {
+  margin-bottom: 30px;
+  color: #646cff;
+}
+
+.sem-dados {
+  color: #888;
+  font-style: italic;
+}
+
+.tabela-listagem {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #2a2a2a;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.tabela-listagem thead {
+  background-color: #333;
+}
+
+.tabela-listagem th {
+  padding: 15px;
+  text-align: center;
+  color: #fff;
+  font-weight: 600;
+  border-bottom: 2px solid #444;
+}
+
+.tabela-listagem td {
+  padding: 15px;
+  color: #ddd;
+  border-bottom: 1px solid #444;
+}
+
+.tabela-listagem tbody tr:hover {
+  background-color: #333;
+}
+
+.tabela-listagem .acoes {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.btn-editar,
+.btn-excluir {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1em;
+}
+
+.btn-editar {
+  background-color: #4caf50;
+}
+
+.btn-editar:hover {
+  background-color: #179e1e;
+}
+
+.btn-excluir {
+  background-color: #f44336;
+}
+
+.btn-excluir:hover {
+  background-color: #da190b;
+}
+
+.btn-voltar {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  background-color: #444;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none;
+  z-index: 1001;
+}
+
+.btn-voltar:hover {
+  background-color: #666;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.65);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  padding: 16px;
+}
+
+.modal-container {
+  width: min(500px, 100%);
+  background-color: #1a1a1a;
+  border-radius: 10px;
+  padding: 24px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+}
+
+.modal-container h2 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #646cff;
+  text-align: left;
+}
+
+.modal-container .form-buttons {
+  justify-content: flex-end;
+}

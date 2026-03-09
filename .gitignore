@@ -1,0 +1,19 @@
+# .NET build artifacts
+**/bin/
+**/obj/
+**/temp-build/
+
+# Node.js dependencies/build outputs
+**/node_modules/
+**/dist/
+
+# IDE/editor metadata
+**/.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# OS noise
+.DS_Store
+Thumbs.db
